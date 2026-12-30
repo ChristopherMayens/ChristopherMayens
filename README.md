@@ -1,5 +1,4 @@
-
-# Hey there 👋
+# Christopher H. Mayens
 
 Computer engineering grad, currently working on RAG systems and AI agents.
 
