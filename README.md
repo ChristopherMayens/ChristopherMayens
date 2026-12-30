@@ -10,4 +10,4 @@ Computer engineering grad, currently working on RAG systems and AI agents.
 
 **Tools:** Git, Jira, Linux, VS Code, AWS (S3, CloudFront)
 
-Languages: English and Spanish
+**Languages**: English and Spanish
