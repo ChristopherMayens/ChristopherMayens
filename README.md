@@ -1,4 +1,4 @@
-# Christopher H. Mayens Matías
+# Christopher H. Mayens
 
 Computer engineer from UPRM focused on AI engineering, with a background in
 software development and embedded systems.
