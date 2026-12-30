@@ -1,7 +1,7 @@
-# Christopher H. Mayens
 
-Computer engineer from UPRM focused on AI engineering, with a background in
-software development and embedded systems.
+# Hey there 👋
+
+Computer engineering grad, currently working on RAG systems and AI agents.
 
 **AI:** search algorithms, optimization, constraint satisfaction, Monte Carlo simulation, intelligent agents
 
