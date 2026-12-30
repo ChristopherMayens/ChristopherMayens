@@ -1,16 +1,14 @@
-## Hi there 👋
+# Christopher H. Mayens Matías
 
-<!--
-**ChristopherMayens/ChristopherMayens** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineer from UPRM focused on AI engineering, with a background in
+software development and embedded systems.
 
-Here are some ideas to get you started:
+**AI:** search algorithms, optimization, constraint satisfaction, Monte Carlo simulation, intelligent agents
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Software:** Python, Java, C++, C, JavaScript, Dart/Flutter, REST APIs
+
+**Embedded and hardware:** MSP430 microcontrollers, Verilog, FPGA design
+
+**Tools:** Git, Jira, Linux, VS Code, AWS (S3, CloudFront)
+
+Languages: English and Spanish
